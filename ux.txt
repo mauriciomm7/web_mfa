@@ -1,0 +1,41 @@
+
+PAGE: 02_eubd.py
+
+Title: European Union Legal Act Proposals Database (EULAP DB)
+
+ _______________   _______________ 
+|    Ongoing    | |      EEA      | 
+|               | |               |
+|_______________| |_______________|
+
+ 				 
+( Ongoing | Completed | All )     ( EEA ) (EEA Network)  |SEARCH BOX....  |     
+
+----------------------------------------------------------------------------------------- 
+ Process ID       START      Title                         Status  EEA
+2026/0340/COD 	2026.10.27   Proposal for a REGULATION      86%    
+
+Service                 Leader            AI Summary      Norwegian Ministry
+DG for Migration...   Magnus BRUNNER    The proposal...   Ministry of Local...
+
+EUR-Lex Link
+
+
+PAGE: 00_workspace.py 
+
+
+
+ Process ID       START      Title                         Status  EEA
+2026/0340/COD 	2026.10.27   Proposal for a REGULATION      86%    Yes
+
+
+In charge 	Notes     Hearing?       
+Dropdown	Text     Dropdown/Pill
+
+
+PAGE: 03_docs.py
+
+
+
+PAGE: 01_about.py 
+

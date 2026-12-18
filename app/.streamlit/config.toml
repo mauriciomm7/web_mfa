@@ -1,0 +1,64 @@
+[server]
+enableStaticServing = true
+
+
+[[theme.fontFaces]]
+family = "SpaceGrotesk"
+url = "app/static/SpaceGrotesk-VariableFont_wght.ttf"
+
+
+[[theme.fontFaces]]
+family = "SpaceMono"
+url = "app/static/SpaceMono-Bold.ttf"
+style = "normal"
+weight = 700
+
+
+[[theme.fontFaces]]
+family = "SpaceMono"
+url = "app/static/SpaceMono-BoldItalic.ttf"
+style = "italic"
+weight = 700
+
+
+[[theme.fontFaces]]
+family = "SpaceMono"
+url = "app/static/SpaceMono-Italic.ttf"
+style = "italic"
+weight = 400
+
+
+[[theme.fontFaces]]
+family = "SpaceMono"
+url = "app/static/SpaceMono-Regular.ttf"
+style = "normal"
+weight = 400
+
+
+[theme]
+primaryColor = "#3b6ea5"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#e8edf3"
+textColor = "#2b3440"
+linkColor = "#2f5d8a"
+borderColor = "#cfd7e1"
+showWidgetBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "full"
+font = "SpaceGrotesk"
+headingFont = "serif"
+headingFontWeights = [600,500,500,500,500,500]
+headingFontSizes = ["2.5rem", "1.6rem"]
+codeFont = "SpaceMono"
+codeFontSize = ".75rem"
+codeBackgroundColor = "#e6ebf1"
+showSidebarBorder = true
+chartCategoricalColors = ["#0ea5e9", "#059669", "#fbbf24"]
+base = "dark"
+
+
+[theme.sidebar]
+backgroundColor = "#eef2f6"
+secondaryBackgroundColor = "#e8edf3"
+headingFontSizes = ["1.2rem", "1rem", "0.8rem"]
+dataframeHeaderBackgroundColor = "#dde4ec"

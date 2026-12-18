@@ -1,0 +1,16 @@
+LAP - Legal Act Proposals Database
+
+{LAP}
+{LAP_REGISTRY}
+
+
+
+
+
+DAC - Delegated Acts Database
+
+
+PID - Process Identifier 
+
+
+
