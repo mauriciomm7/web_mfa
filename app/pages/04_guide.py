@@ -1,5 +1,6 @@
 import streamlit as st
-from pathlib import Path
+
+from utils.paths import ASSETS_DIR
 
 st.set_page_config(
     page_title="Guidelines",
@@ -8,7 +9,7 @@ st.set_page_config(
 )
 
 
-MD_PATH = Path("assets/kap5_eos_schengen.md")
+MD_PATH = ASSETS_DIR / "kap5_eos_schengen.md"
 SOURCE_URL = "https://www.dfo.no/veileder-til-utredningsinstruksen/kap-5-eos-og-schengen-saker"
 OTHER_URL = "https://www.regjeringen.no/contentassets/fb9f8af4b54844f2821589b3d73b821e/utredningsinstruksen.pdf"
 

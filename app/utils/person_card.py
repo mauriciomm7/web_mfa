@@ -1,7 +1,6 @@
 """ PERSON CARD """
 import streamlit as st
 
-# ROOT = Path("C:/gitprojects/mfa26pil/mfa26pil/web_mfa")
 
 def person_card(p: dict, photo_width: int = 250) -> None:
     left, right = st.columns([1, 3], gap="medium")

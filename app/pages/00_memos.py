@@ -2,21 +2,17 @@
 # app/pages/00_memos.py
 import sqlite3
 import zlib
-from pathlib import Path
 from urllib.parse import urlparse
 import duckdb
 import pandas as pd
 import streamlit as st
 
+from utils.paths import MEMO_DB_PATH, MFA_DB_PATH
+
 
 st.set_page_config(layout="wide")
 st.title("Memos workspace", text_alignment="left")
 
-
-# ===== PATHS =====
-DB_DIR = Path(__file__).resolve().parents[2] / "db"   # web_mfa/db
-MFA_DB_PATH = DB_DIR / "mfa_db.duckdb"
-MEMO_DB_PATH = DB_DIR / "memos.sqlite"
 
 PRIORITY_OPTIONS = ["Yes", "No"]
 

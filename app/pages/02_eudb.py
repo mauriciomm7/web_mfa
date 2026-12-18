@@ -3,12 +3,12 @@ import streamlit as st
 import duckdb
 import pandas as pd
 
+from utils.paths import MFA_DB_PATH
+
 
 st.set_page_config(layout='wide', page_title='EU LAPs DB', initial_sidebar_state='collapsed')
 st.title("EU Legal Act Proposals Database", text_alignment='left')
 
-
-MFA_DB_PATH = "C:/gitprojects/mfa26pil/mfa26pil/web_mfa/db/mfa_db.duckdb"
 
 SELECTED_COLS = ['pid', 'EEA', 'process_type', 'status_pct', 'start_date', 'pid_title',
                  'summary', 'responsible_authority', 'leading_service', 'leading_person',
